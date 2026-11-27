@@ -19,7 +19,7 @@ jobs:
           flutter-version: '3.24.0'
           channel: 'stable'
       - name: Initialize Android files
-        run: flutter create --platforms=android .
+        run: flutter create --platforms=android --project-name cv_builder_app .
       - name: Get dependencies
         run: flutter pub get
       - name: Build APK
@@ -29,4 +29,4 @@ jobs:
         with:
           name: cv-builder-release-apk
           path: build/app/outputs/flutter-apk/app-release.apk
-
+          
